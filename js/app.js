@@ -2368,7 +2368,8 @@
   }
 
   function toast(msg, ic = 'check') {
-    const el = document.createElement('div'); el.className = 'toast'; el.innerHTML = `${icon(ic, 18)}<span>${msg}</span>`;
+    // msg에는 닉네임·동아리 이름처럼 사용자가 입력한 글자가 들어가므로, 태그로 해석되지 않게 esc()로 바꿔 넣는다
+    const el = document.createElement('div'); el.className = 'toast'; el.innerHTML = `${icon(ic, 18)}<span>${esc(msg)}</span>`;
     $('#toasts').appendChild(el); setTimeout(() => el.remove(), 2600);
   }
   /* ── 카카오 로그인: config.js에 JavaScript 키가 있으면 실제 카카오로, 없으면 데모로 동작해요 ── */

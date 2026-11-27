@@ -4,3 +4,13 @@ xcuserdata/
 *.xcuserstate
 DerivedData/
 build/
+
+# 비밀값·개인 자료 (git에 올리지 않음)
+.env
+.env.*
+!.env.example
+*.enc.json
+데이터/
+
+# 라이브러리 폴더
+node_modules/
